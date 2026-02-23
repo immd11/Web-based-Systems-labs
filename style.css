@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li label,
+ol li label {
+    color: green;
+    font-size: 13pt;
+}
+
+.SF {
+    color: blue;
+    text-decoration: underline;
+    font-weight: bold;
+}

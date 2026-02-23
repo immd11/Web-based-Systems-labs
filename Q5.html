@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+   <title>Create your Own Graduation Party Card</title>
+   <link rel="stylesheet" type="text/css" href="webStyles.css">
+   <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+   <h1 align="center">Welcome to the Graduation Ceramony</h1>
+   
+   <form method="post" action="../Lab2_Q2.html" autocomplete="on">
+         
+      <label>Choose your favorite Color :   </label>
+      <input type="color" id="color" autofocus/>
+      (Hexadecimal code such as #ADD8E6)
+         
+      <p>
+      <label>Celebration Date :   </label>
+      <input type="date" id="date"/> (date input)
+      </p>
+         
+      <p>
+      <label>Accurate Graduation Date! (LocalTime) :   </label>
+      <input type="datetime-local"/> (datetime-local input)
+      </p>
+         
+      <p>
+      <label>Your Summer Vacation Starts on :   </label>
+      <input type="month" id="month" /> (yyyy-mm)
+      </p>
+         
+      <h2 class="SF">Accepting the invitation:</h2>
+         
+      <p>
+      <ul>
+            <li>
+               <label>Your Email :   </label>
+               <input type="email" placeholder="user@uod.edu.sa" id="email" required/>
+            </li>
+            
+            <li>
+               <label>Your mobile No </label>
+               <input type="tel" placeholder="+(966) ##-###-####" 
+                      pattern="\+\(\d{3}\) \d{2}-\d{3}-\d{4}" 
+                      id="mobile" required/>
+            </li>
+      </ul>
+      </p>
+         
+      <p>
+      <input type="text" id="txtListHalls" placeholder="Select a hall" list="halls">
+         
+      <datalist id="halls">
+            <option value="Main Hall">
+            <option value="Green Hall">
+            <option value="Officail Hall">
+      </datalist>
+      </p>
+         
+      <p>
+      <input type="submit"  value="submit">
+      <input type="reset"  value="clear">
+      </p>
+         
+   </form>
+      
+   <article>
+         <details>
+            <summary>More on Graduation Ceremony Preparation ..</summary>
+            Graduation is the action of receiving or conferring an academic degree or the ceremony that is sometimes associated, where students become graduates. Before the graduation, candidates are referred to as graduands. The date of graduation is often called graduation day. The graduation itself is also called commencement, convocation or invocation, though in some cases inaccurately.
+         </details>
+   </article>
+      
+</body>	
+</html>
